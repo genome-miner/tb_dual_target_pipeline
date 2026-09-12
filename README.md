@@ -4,8 +4,6 @@
 
 # TB-DualTarget: Integrated Computational Pipeline for Drug Repurposing and B-Cell Vaccine Epitope Prediction in *Mycobacterium tuberculosis*
 
-### Dual-Purpose Target Discovery via Molecular Docking, Immunoinformatics, and Cross-Database Validation
-
 <p align="center">
 <img src="https://img.shields.io/badge/Status-Complete-success?style=flat-square"/>
 <img src="https://img.shields.io/badge/Domain-Bioinformatics-green?style=flat-square"/>
@@ -47,7 +45,7 @@
 
 ## <a id="project-overview"></a>📖 Project Overview
 
-Tuberculosis remains a leading global infectious killer, with rising multidrug-resistant (MDR) strains threatening existing treatments. This project applies an integrated computational pipeline, molecular docking & immunoinformatics to test three _M. tuberculosis_ proteins (**InhA, DprE1, and Rv1258c**) to see whether a target can be both druggable and immunogenic, making it a candidate for combined drug and vaccine development.
+Tuberculosis remains a leading global infectious killer, with rising multidrug-resistant (MDR) strains threatening existing treatments. This project applies an integrated computational pipeline, molecular docking & immunoinformatics to test three _M. tuberculosis_ proteins (**InhA, DprE1, and Rv1258c**) to see whether a target can be both druggable and vaccine-relevant, making it a candidate for combined drug and vaccine development.
 
 ---
 
@@ -264,12 +262,12 @@ Isoniazid and ethionamide (known InhA inhibitors) were docked first as benchmark
 | Thioridazine | InhA + NADH | −7.5 | 0 H-bonds, 0 clashes (ChimeraX) | Excluded |
 | Thioridazine | Rv1258c | −8.2 | Carbon-H-bond, Pi-Sigma, Pi-Alkyl (ALA48/110/113/114, ILE27, THR51, LEU55, TYR357) | **Flagship** |
 
-**Interpretation:** Benchmark drugs showed expected interactions with the NADH cofactor, providing a reference point for evaluating the repurposing candidates. Metformin bound both InhA and DprE1 with affinities comparable to the benchmarks, forming plausible cofactor-directed interactions, though its therapeutic relevance would require experimental validation given metformin's different established pharmacology. Disulfiram's DprE1 result is consistent with its documented role as a covalent DprE1 inhibitor, supporting DprE1's relevance as a druggable target. Thioridazine's InhA result was numerically strong but structurally unsupported (0 H-bonds) and was excluded; its Rv1258c result was the strongest and most structurally coherent docking finding in this project.
+**Interpretation:** Benchmark drugs showed expected interactions with the NADH cofactor, providing a reference point for evaluating the repurposing candidates. Metformin bound both InhA and DprE1 with affinities comparable to the benchmarks, forming plausible cofactor-directed interactions. These findings represent computational repurposing hypotheses that require experimental validation. Disulfiram's DprE1 result is consistent with its documented role as a covalent DprE1 inhibitor, supporting DprE1's relevance as a druggable target. Thioridazine's InhA result was numerically strong but structurally unsupported (0 H-bonds) and was excluded; its Rv1258c result was the strongest and most structurally coherent docking finding in this project.
 
 ---
 
 ## <a id="molecular-simulation-rv1258"></a> Molecular Simulation Results (Rv1258)
-*Preliminary 5-ns MD simulation confirms binding stability of the flagship thioridazine-Rv1258c complex, supporting docking predictions.*
+*The preliminary 5-ns MD simulation showed that the complex remained associated after an initial structural adjustment.*
 
 ### Summary of Key Metrics
 
@@ -374,7 +372,7 @@ A five-step screening pipeline was applied to identify, then validate, candidate
 | GGALGEE | 100% | 2.5–2.7 | ~103 (InhA) |
 | GKPHHTSRPQ | 100% | 2×10⁻⁴ | 129 (Rv1258c, incl. BCG strain) |
 
-**Interpretation:** All three candidates are 100% conserved across multiple *M. tuberculosis* isolates. GKPHHTSRPQ shows the strongest statistical signal and is conserved even in the BCG vaccine strain.
+**Interpretation:** All three candidates have 100% sequence identity among the BLASTp matches identified in the analyzed dataset. GKPHHTSRPQ shows the strongest statistical signal and is conserved even in the BCG vaccine strain.
 
 ---
 
@@ -392,7 +390,7 @@ A five-step screening pipeline was applied to identify, then validate, candidate
 
 ## <a id="key-finding"></a>🌟 Key Finding
 
-Rv1258c emerged as this project's strongest dual-purpose target: it produced the strongest docking result overall (thioridazine, −8.2 kcal/mol) and contained a conserved, antigenic, non-allergenic, and non-toxic predicted B-cell epitope (GKPHHTSRPQ) absent from IEDB. InhA also demonstrated dual-purpose potential through metformin docking and two retained predicted B-cell epitopes (QTGMGIN and GGALGEE), while Rv1258c stood out as the strongest overall integrative candidate.
+Rv1258c emerged as this project's strongest computational dual-purpose candidate: it produced the strongest docking result overall (thioridazine, −8.2 kcal/mol) and contained a conserved, antigenic, non-allergenic, and non-toxic predicted B-cell epitope (GKPHHTSRPQ) absent from IEDB. InhA also demonstrated dual-purpose potential through metformin docking and two retained predicted B-cell epitopes (QTGMGIN and GGALGEE), while Rv1258c stood out as the strongest overall integrative candidate.
 
 ---
 
