@@ -66,7 +66,7 @@ Tuberculosis remains a leading global infectious killer, with rising multidrug-r
 ## <a id="repository-structure"></a>📁 Repository Structure
 
 ```bash
-tb-dual-target-pipeline/
+TB_Project/
 ├── Proteins/
 ├── Prepared_proteins/
 ├── Drugs/
@@ -86,7 +86,7 @@ tb-dual-target-pipeline/
 <summary>Click to expand full structure</summary>
 
 ```bash
-TB-project/
+TB_Project/
 │
 ├── Proteins/
 │   ├── InhA.pdb
