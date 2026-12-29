@@ -86,7 +86,7 @@ tb-dual-target-pipeline/
 <summary>Click to expand full structure</summary>
 
 ```bash
-tb-dual-target-pipeline/
+TB-project/
 │
 ├── Proteins/
 │   ├── InhA.pdb
