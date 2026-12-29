@@ -266,7 +266,7 @@ Isoniazid and ethionamide (known InhA inhibitors) were docked first as benchmark
 
 ---
 
-## <a id="molecular-simulation-rv1258"></a> Molecular Simulation Results (Rv1258)
+## <a id="molecular-simulation-rv1258c"></a> Molecular Simulation Results (Rv1258c)
 *The preliminary 5-ns MD simulation showed that the complex remained associated after an initial structural adjustment.*
 
 ### Summary of Key Metrics
