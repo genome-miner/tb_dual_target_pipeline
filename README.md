@@ -25,7 +25,7 @@
 - <a href="#pipeline-overview">Pipeline Overview</a>
 - <a href="#tools--databases">Tools & Databases</a>
 - <a href="#part-1-drug-repurposing-molecular-docking">Part 1: Drug Repurposing: Molecular Docking</a>
-- <a href="#molecular-simulation-rv1258">Molecular Simulation Results (Rv1258)</a>
+- <a href="#molecular-simulation-rv1258">Molecular Simulation Results (Rv1258c)</a>
 - <a href="#part-2-vaccine-target-identification">Part 2: Vaccine Target Identification</a>
   - <a href="#part-2-a-iedb-known-epitope-search">A: IEDB Known-Epitope Search</a>
   - <a href="#part-2-b-cell-epitope-prediction-bepipred-30">B: Epitope Prediction — BepiPred-3.0</a>
